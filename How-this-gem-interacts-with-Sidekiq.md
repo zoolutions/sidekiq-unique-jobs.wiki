@@ -17,4 +17,4 @@ Now the job is locked and no more items with the same combination of arguments w
 
 ## Sidekiq::Processor
 
-This is where the code in your perform method is executed. Before we execute the code however the server middleware is run. The locks behave differently but each lock class has an execute method and this is what gets called by the server middleware. If the execute method is successful it will yield to the server middleware.
+This is where the code in your perform method is executed. Before we execute the code however the server middleware is run. The locks behave differently but each lock class has an execute method and this is what gets called by the server middleware. If the execute method is successful it will yield to the server middleware. See the page about Locking & Unlocking for more information on how the locks differ https://github.com/mhenrixon/sidekiq-unique-jobs/wiki/Locking-&-Unlocking
