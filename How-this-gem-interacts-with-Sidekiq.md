@@ -2,7 +2,7 @@ Sidekiq is actually quite simple. It consists of two parts, a client and a serve
 
 ## Sidekiq::Client
 
-When your worker class is adding a job to sidekiq it goes through the configured middleware before it is finally sent to redis. Depending on wether you told the worker to perform the job async or on a schedule it ends up either directly in the `insert-queue-name` queue or in the `schedule` queue. They are treated differently in Sidekiq but the way this gem works is the same for both scenarios. 
+When your worker class is adding a job to sidekiq it goes through the configured middleware before it is finally sent to redis. Depending on whether you told the worker to perform the job async or on a schedule it ends up either directly in the `insert-queue-name` queue or in the `schedule` queue. They are treated differently in Sidekiq but the way this gem works is the same for both scenarios. 
 
 When the client middleware runs we create a lock for a combination of things: 
 - The class name of the worker that is running the job (can be skipped by configuration `unique_across_workers`)
