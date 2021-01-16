@@ -14,7 +14,7 @@
 
 ## When is my lock released?
 
-- **UntilExpired** - when the configured `lock_expiration` is hit. No other unlocking happens, unless you specify the configuration option `lock_expiration: kind_of(Integer)` the lock would never be released.
+- **UntilExpired** - when the configured `lock_ttl` is hit. No other unlocking happens, unless you specify the configuration option `lock_ttl: kind_of(Integer)` the lock would never be released.
 
 - **UntilExecuted** - after your worker is done executing its code.
 
